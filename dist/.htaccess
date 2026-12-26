@@ -1,0 +1,22 @@
+<IfModule mod_headers.c>
+  # Permitir que o site seja incorporado em iframes apenas dos nossos domínios.
+  # "ALLOWALL" nao e um valor valido de X-Frame-Options (os navegadores o ignoram),
+  # por isso usamos frame-ancestors, que permite listar os dominios autorizados.
+  Header always unset X-Frame-Options
+  Header always set Content-Security-Policy "frame-ancestors 'self' https://translationsr.com https://*.translationsr.com"
+
+  # CORS restrito aos nossos proprios dominios e somente para leitura.
+  Header always set Access-Control-Allow-Origin "https://translationsr.com"
+  Header always set Access-Control-Allow-Methods "GET, OPTIONS"
+  Header always set Access-Control-Allow-Headers "Content-Type"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-l
+  RewriteRule . /index.html [L]
+</IfModule>
