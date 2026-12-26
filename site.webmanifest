@@ -3,12 +3,12 @@
     "short_name": "Translationsr",
     "icons": [
         {
-            "src": "/images/optimized/site-icon.png",
+            "src": "/media/brand/site-icon.png",
             "sizes": "192x192",
             "type": "image/png"
         },
         {
-            "src": "/images/optimized/site-icon.png",
+            "src": "/media/brand/site-icon.png",
             "sizes": "512x512",
             "type": "image/png"
         }
