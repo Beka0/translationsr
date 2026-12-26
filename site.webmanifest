@@ -3,12 +3,12 @@
     "short_name": "Translationsr",
     "icons": [
         {
-            "src": "/TranslationsR_Icone_bola_branca copy copy copy.png",
+            "src": "/images/optimized/site-icon.png",
             "sizes": "192x192",
             "type": "image/png"
         },
         {
-            "src": "/TranslationsR_Icone_bola_branca copy copy copy.png",
+            "src": "/images/optimized/site-icon.png",
             "sizes": "512x512",
             "type": "image/png"
         }
