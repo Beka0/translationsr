@@ -9,6 +9,10 @@
       "destination": "https://wp.translationsr.com/games/:path*"
     },
     {
+      "source": "/certified-translations",
+      "destination": "/certified-translations.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
